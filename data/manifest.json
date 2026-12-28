@@ -3,14 +3,14 @@
   "stages": {
     "fetch": {
       "counts": {
-        "changed": 6200,
-        "companies": 6200,
-        "taxonomy_terms": 612
+        "changed": 6426,
+        "companies": 6426,
+        "taxonomy_terms": 616
       },
-      "finished_at": "2026-09-04T18:35:54.487017+00:00",
+      "finished_at": "2026-12-28T05:25:23.466899+00:00",
       "key": "b7662504ce2aea4c7f16a7bf6cd0ae5841e72cb5e42035b2a628e7950cad4505",
       "outputs": {
-        "normalized/companies.jsonl": "451bee51111fc345a0b0e5b36f7dd6d18fcc9b921a1da52edda461669aebd239"
+        "normalized/companies.jsonl": "c4e12f5f400399e7be745614f5121c87625bca4d2f986357162ace4e35674bfd"
       }
     }
   }
